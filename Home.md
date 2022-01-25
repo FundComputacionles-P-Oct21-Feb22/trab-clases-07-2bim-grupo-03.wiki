@@ -1,7 +1,7 @@
 
 # Trabajo Grupal
 Integrantes: Pablo Figueroa y Ronin Carrión 
-## Herramientas para ciencia de datos en lenguaje Java
+## Herramientas para ciencia de datos en lenguaje Python
 
 
 ## Bibliografía
