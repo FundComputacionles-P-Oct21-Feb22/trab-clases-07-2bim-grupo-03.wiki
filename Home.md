@@ -3,7 +3,7 @@
 Integrantes: Pablo Figueroa y Ronin Carrión 
 ## Herramientas para ciencia de datos en lenguaje Python
 
-
+![](https://github.com/FundComputacionles-P-Oct21-Feb22/trab-clases-07-2bim-grupo-03/blob/main/Cuadro%20sin%C3%B3ptico%20en%20blanco%20(3).png)
 ## Bibliografía
 
 Aptitud, A. (2021, 20 abril). 31 Marcos e interfaces de programación de ciencia de datos. Aptude IT Consulting & Support Services. Recuperado 25 de enero de 2022, de https://aptude.com/es/Ciencia-de-los-datos/entrada/31-marcos-e-interfaces-de-programaci%C3%B3n-de-ciencia-de-datos/
